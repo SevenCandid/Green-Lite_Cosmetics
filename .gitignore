@@ -1,0 +1,26 @@
+# Ignore macOS system files
+.DS_Store
+
+# Ignore deployment ZIPs
+*.zip
+
+# Ignore sensitive database backups/exports
+database_export.sql
+sql/
+
+# Ignore user uploads (we don't want test images saved in the repo)
+uploads/products/*
+!uploads/products/.gitkeep
+uploads/carousel/*
+!uploads/carousel/.gitkeep
+uploads/gallery/*
+!uploads/gallery/.gitkeep
+
+# Ignore IDE/editor files
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
